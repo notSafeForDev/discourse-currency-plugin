@@ -1,0 +1,18 @@
+en:
+  js:
+    economy:
+      topic_cost: "Creating a topic in %{category} costs %{cost} %{currency}. You have %{balance}."
+      join_cost: "%{cost} %{currency} to join"
+      balance: "%{balance} %{currency}"
+      admin:
+        title: "Currency plugin"
+        setup: "Gamification points to currency"
+        setup_confirm: "Give every user currency equal to the gamification points they earned before the currency was enabled? This can only be done once."
+        setup_done: "Started. Every user will have their currency within a few minutes."
+        give: "Give currency"
+        give_title: "Give currency to a user"
+        give_done: "Gave %{amount} %{currency} to %{username}. Their balance is now %{balance}."
+        username: "Username"
+        amount: "Amount"
+        reason: "Reason"
+        reason_description: "Optional. Saved with the transaction."

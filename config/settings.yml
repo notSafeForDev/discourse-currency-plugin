@@ -1,0 +1,120 @@
+plugins:
+  economy_enabled:
+    default: false
+    client: true
+  economy_currency_name:
+    default: "Erobucks"
+    client: true
+  economy_balance_visible_to_groups:
+    type: group_list
+    default: "1|2"
+    client: false
+  economy_topic_costs:
+    type: objects
+    default: []
+    client: false
+    schema:
+      name: topic_cost
+      identifier: name
+      properties:
+        name:
+          type: string
+          label: "Name"
+          description: "Name for this rule."
+          validations:
+            max_length: 100
+        members_of:
+          type: groups
+          disallowed_groups: "1"
+          label: "Members of"
+          description: "Which members the price applies to. Leave empty to apply it to everyone. If several entries match a user, the first one applies."
+        categories:
+          type: categories
+          required: true
+          label: "Categories"
+          description: "Which topics this cost applies to."
+          validations:
+            min: 1
+        cost:
+          type: integer
+          required: true
+          label: "Cost"
+          description: "How much currency creating the topic costs."
+          validations:
+            min: 0
+  economy_join_group_costs:
+    type: objects
+    default: []
+    client: false
+    schema:
+      name: group_cost
+      identifier: name
+      properties:
+        name:
+          type: string
+          label: "Name"
+          description: "Name for this rule."
+          validations:
+            max_length: 100
+        members_of:
+          type: groups
+          label: "Members of"
+          description: "Which members the price applies to. Leave empty to apply it to everyone. If several entries match a user, the first one applies."
+        join_groups:
+          type: groups
+          required: true
+          label: "Join groups"
+          description: "Joining any of these groups costs currency."
+          validations:
+            min: 1
+        cost:
+          type: integer
+          required: true
+          label: "Cost"
+          description: "How much currency joining the group costs."
+          validations:
+            min: 0
+  economy_rewards:
+    type: objects
+    default: '[{"action":"like_received","amount":1}]'
+    client: false
+    schema:
+      name: reward
+      identifier: action
+      properties:
+        action:
+          type: enum
+          required: true
+          label: "Action"
+          description: "The gamification action that earns currency."
+          choices:
+            - like_received
+            - like_given
+            - solution
+            - user_invited
+            - time_read
+            - post_read
+            - topic_created
+            - post_created
+            - flag_created
+            - day_visited
+            - reaction_received
+            - reaction_given
+            - chat_reaction_received
+            - chat_reaction_given
+            - chat_message_created
+        amount:
+          type: integer
+          required: true
+          label: "Amount"
+          description: "How much currency the action earns. Actions that aren't listed earn nothing."
+          validations:
+            min: 0
+  economy_start_date:
+    default: ""
+    hidden: true
+    client: false
+  economy_points_cloned:
+    default: false
+    hidden: true
+    client: false

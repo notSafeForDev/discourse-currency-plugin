@@ -1,0 +1,12 @@
+en:
+  site_settings:
+    economy_enabled: "Enable the virtual economy"
+    economy_currency_name: "Name of the currency shown to users"
+    economy_balance_visible_to_groups: "Groups that can see every user's balance on their profile. Users can always see their own."
+    economy_topic_costs: "What it costs to create topics in categories."
+    economy_join_group_costs: "What it costs to join groups."
+    economy_rewards: "What each gamification action earns."
+  economy:
+    insufficient: "This costs %{cost} %{currency}, but you only have %{balance}."
+    join_group_cost: "Joining %{group} costs %{cost} %{currency}. You have %{balance}."
+    already_cloned: "Gamification points have already been converted to currency."

@@ -1,0 +1,17 @@
+// Puts the join cost next to the Join button on group cards.
+.group-membership:has(.economy-join-cost) {
+  display: flex;
+  align-items: center;
+  gap: 0.5em;
+}
+
+// The balance at the top of the user menu, lined up with the menu items below it.
+.economy-menu-balance {
+  padding: 0.5em 1em;
+  border-bottom: 1px solid var(--primary-low);
+}
+
+// The panel spreads its children apart; this keeps the list directly under the balance.
+.quick-access-panel:has(> .economy-menu-balance) > .panel-body-bottom {
+  margin-top: auto;
+}
