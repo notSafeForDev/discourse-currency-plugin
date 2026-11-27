@@ -44,7 +44,7 @@ Earnings count from the day the currency was enabled. Earnings are updated every
 | Setting | Description |
 |---|---|
 | `economy enabled` | Turns the economy on. |
-| `economy currency name` | The name shown to users. Default `Erobucks`. |
+| `economy currency name` | The name shown to users. Default `Coins`. |
 | `economy balance visible to groups` | Groups that can see everyone's balance on their profile. Users can always see their own. Default admins and moderators. |
 | `economy topic costs` | What it costs to create a topic in a category (see below). |
 | `economy join group costs` | What it costs to join a group (see below). |

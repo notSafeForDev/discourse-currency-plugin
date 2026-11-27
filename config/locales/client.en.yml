@@ -7,7 +7,8 @@ en:
       admin:
         title: "Currency plugin"
         setup: "Gamification points to currency"
-        setup_confirm: "Give every user currency equal to the gamification points they earned before the currency was enabled? This can only be done once."
+        setup_already_done: "Gamification points converted"
+        setup_confirm: "Give every user currency equal to their gamification points? This can only be done once."
         setup_done: "Started. Every user will have their currency within a few minutes."
         give: "Give currency"
         give_title: "Give currency to a user"

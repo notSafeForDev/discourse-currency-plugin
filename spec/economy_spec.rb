@@ -209,7 +209,13 @@ RSpec.describe DiscourseEconomy do
 
       expect(response.status).to eq(422)
       expect(response.parsed_body["errors"]).to contain_exactly(
-        I18n.t("economy.join_group_cost", group: group.name, cost: 3, currency: "Erobucks", balance: 0),
+        I18n.t(
+          "economy.join_group_cost",
+          group: group.name,
+          cost: 3,
+          currency: SiteSetting.economy_currency_name,
+          balance: 0,
+        ),
       )
       expect(response.parsed_body["skip_error_prefix"]).to eq(true)
     end

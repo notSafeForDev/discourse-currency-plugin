@@ -3,7 +3,7 @@ plugins:
     default: false
     client: true
   economy_currency_name:
-    default: "Erobucks"
+    default: "Coins"
     client: true
   economy_balance_visible_to_groups:
     type: group_list
@@ -117,4 +117,4 @@ plugins:
   economy_points_cloned:
     default: false
     hidden: true
-    client: false
+    client: true

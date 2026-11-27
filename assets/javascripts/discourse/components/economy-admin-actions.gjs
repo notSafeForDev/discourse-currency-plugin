@@ -9,6 +9,7 @@ import EconomyGive from "./modal/economy-give";
 export default class EconomyAdminActions extends Component {
   @service dialog;
   @service modal;
+  @service siteSettings;
 
   @action
   showGive() {
@@ -39,10 +40,18 @@ export default class EconomyAdminActions extends Component {
       @icon="coins"
       @label="economy.admin.give"
     />
-    <@actions.Default
-      @action={{this.confirmSetup}}
-      @icon="copy"
-      @label="economy.admin.setup"
-    />
+    {{#if this.siteSettings.economy_points_cloned}}
+      <@actions.Default
+        @disabled={{true}}
+        @icon="check"
+        @label="economy.admin.setup_already_done"
+      />
+    {{else}}
+      <@actions.Default
+        @action={{this.confirmSetup}}
+        @icon="copy"
+        @label="economy.admin.setup"
+      />
+    {{/if}}
   </template>
 }

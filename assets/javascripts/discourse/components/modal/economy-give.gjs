@@ -55,7 +55,7 @@ export default class EconomyGive extends Component {
             @name="amount"
             @title={{i18n "economy.admin.amount"}}
             @type="input-number"
-            @validation="required|number"
+            @validation="required|integer|between:1,1000000"
             as |field|
           >
             <field.Control max="1000000" min="1" step="1" />
